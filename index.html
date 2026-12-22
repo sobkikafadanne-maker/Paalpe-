@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAALPE | Protection de l'enfant</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#243044;background:#fff}
+header{background:#0755a5;color:white;padding:15px;text-align:center}
+.logo{width:110px;height:110px;object-fit:contain;background:white;border-radius:50%;padding:4px}
+nav{background:#073b75;padding:14px;text-align:center}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.lang{padding:9px;border:0;border-radius:5px;margin:10px}
+.hero{background:#eaf3fc;padding:55px 20px;text-align:center}
+.hero h1{color:#0755a5;font-size:30px}
+.hero p{font-size:18px;line-height:1.6}
+.btn{display:inline-block;background:#c92c2c;color:white;padding:13px 22px;border-radius:6px;text-decoration:none;margin-top:12px}
+section{padding:35px 20px;text-align:center}
+h2{color:#0755a5}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:15px}
+.card{background:#f1f6fb;padding:22px;border-radius:10px;max-width:300px;flex:1;min-width:230px}
+footer{background:#073b75;color:white;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+<img src="logo.png" class="logo" alt="Logo PAALPE">
+<h1>PAALPE</h1>
+<p>Plateforme d'Action des Acteurs Locaux pour la Protection de l'Enfant</p>
+</header>
+
+<div style="text-align:center">
+<select class="lang" onchange="changeLang(this.value)">
+<option value="fr">Français</option>
+<option value="ar">العربية</option>
+<option value="en">English</option>
+</select>
+</div>
+
+<nav>
+<a href="#accueil" data-fr="Accueil" data-en="Home" data-ar="الرئيسية">Accueil</a>
+<a href="#apropos" data-fr="À propos" data-en="About us" data-ar="من نحن">À propos</a>
+<a href="#actions" data-fr="Nos actions" data-en="Our actions" data-ar="أنشطتنا">Nos actions</a>
+<a href="#contact" data-fr="Contact" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+</nav>
+
+<div class="hero" id="accueil">
+<h1 data-fr="Agir ensemble pour protéger l'enfant" data-en="Working together to protect children" data-ar="نعمل معاً لحماية الطفل">Agir ensemble pour protéger l'enfant</h1>
+<p data-fr="PAALPE s'engage pour la protection et le bien-être de la petite enfance à Pala, au Tchad." data-en="PAALPE is committed to early childhood protection and well-being in Pala, Chad." data-ar="تلتزم PAALPE بحماية الطفولة المبكرة وتعزيز رفاهها في بالا، تشاد.">PAALPE s'engage pour la protection et le bien-être de la petite enfance à Pala, au Tchad.</p>
+<a href="#apropos" class="btn" data-fr="Découvrir PAALPE" data-en="Discover PAALPE" data-ar="اكتشف PAALPE">Découvrir PAALPE</a>
+</div>
+
+<section id="apropos">
+<h2 data-fr="Qui sommes-nous ?" data-en="Who are we?" data-ar="من نحن؟">Qui sommes-nous ?</h2>
+<p data-fr="La Plateforme d'Action des Acteurs Locaux pour la Protection de l'Enfant est une organisation engagée dans la protection de la petite enfance." data-en="The Platform for Action by Local Actors for Child Protection is committed to early childhood protection." data-ar="منصة عمل الفاعلين المحليين لحماية الطفل منظمة ملتزمة بحماية الطفولة المبكرة.">La Plateforme d'Action des Acteurs Locaux pour la Protection de l'Enfant est une organisation engagée dans la protection de la petite enfance.</p>
+</section>
+
+<section id="actions">
+<h2 data-fr="Nos domaines d'action" data-en="Our areas of action" data-ar="مجالات عملنا">Nos domaines d'action</h2>
+<div class="cards">
+<div class="card">
+<h3 data-fr="Protection de l'enfant" data-en="Child protection" data-ar="حماية الطفل">Protection de l'enfant</h3>
+<p data-fr="Promouvoir la protection et les droits des jeunes enfants." data-en="Promoting the protection and rights of young children." data-ar="تعزيز حماية الأطفال الصغار وحقوقهم.">Promouvoir la protection et les droits des jeunes enfants.</p>
+</div>
+<div class="card">
+<h3 data-fr="Sensibilisation" data-en="Awareness" data-ar="التوعية">Sensibilisation</h3>
+<p data-fr="Informer les communautés sur l'importance de la protection de l'enfance." data-en="Informing communities about the importance of child protection." data-ar="توعية المجتمعات بأهمية حماية الطفل.">Informer les communautés sur l'importance de la protection de l'enfance.</p>
+</div>
+<div class="card">
+<h3 data-fr="Mobilisation locale" data-en="Local engagement" data-ar="التعبئة المحلية">Mobilisation locale</h3>
+<p data-fr="Encourager les acteurs locaux à agir ensemble pour les enfants." data-en="Encouraging local actors to work together for children." data-ar="تشجيع الفاعلين المحليين على العمل معاً من أجل الأطفال.">Encourager les acteurs locaux à agir ensemble pour les enfants.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 data-fr="Contact et informations" data-en="Contact and information" data-ar="الاتصال والمعلومات">Contact et informations</h2>
+<p>PAALPE – Pala, Tchad</p>
+<p>Responsable : Sissi Tao</p>
+<p data-fr="Pour toute information, contactez notre organisation." data-en="For information, contact our organization." data-ar="للحصول على معلومات، يرجى التواصل مع منظمتنا.">Pour toute information, contactez notre organisation.</p>
+</section>
+
+<footer>
+<strong>PAALPE</strong>
+<p>© 2026 – Protection de la petite enfance</p>
+</footer>
+
+<script>
+function changeLang(lang){
+document.querySelectorAll("[data-"+lang+"]").forEach(el=>{
+el.textContent=el.getAttribute("data-"+lang);
+});
+document.documentElement.lang=lang;
+document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+}
+</script>
+</body>
+</html>
